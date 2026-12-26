@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gemini AI Personal Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1 class="main-heading">Gemini AI Personal Assistant</h1>
+
+    <div class="container">
+
+        <h2>Ask Anything</h2>
+
+        <form id="askForm">
+
+            <input
+                type="text"
+                name="question"
+                placeholder="Ask anything..."
+                required
+            >
+
+            <button type="submit">Ask Gemini</button>
+
+        </form>
+
+        <p id="ans-loading" class="loading" style="display: none;">
+            Gemini is thinking...
+        </p>
+
+        <p id="answer"></p>
+
+        <hr>
+
+        <h2>Summarize Email</h2>
+
+        <form id="emailForm">
+
+            <textarea
+                name="email"
+                placeholder="Paste your email here..."
+                rows="6"
+                required
+            ></textarea>
+
+            <button type="submit">Summarize Email</button>
+
+        </form>
+
+        <p id="summary-loading" class="loading" style="display: none;">
+            Summarizing your email...
+        </p>
+
+        <p id="summary"></p>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
